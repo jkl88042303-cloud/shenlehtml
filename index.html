@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <title>撰曄建築數位影像 | 官方網站</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+  <style>
+    body {
+      position: relative;
+      /* 大理石紋路背景設計 */
+      background-color: #f8f9fa;
+      background-image: 
+        linear-gradient(125deg, rgba(200,200,200,0.1) 0%, rgba(200,200,200,0.1) 1%,transparent 1%, transparent 100%), 
+        linear-gradient(55deg, rgba(200,200,200,0.1) 0%, rgba(200,200,200,0.1) 1%,transparent 1%, transparent 100%), 
+        linear-gradient(170deg, rgba(150,150,150,0.05) 0%, rgba(150,150,150,0.05) 1%,transparent 1%, transparent 100%);
+      background-size: 100% 100%;
+      color: #333;
+      font-family: 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+    }
+
+    /* 導覽列樣式 */
+    .navbar {
+      background-color: rgba(255, 255, 255, 0.95) !important;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      border-bottom: 2px solid #00d1ff;
+    }
+    .navbar-brand {
+      font-weight: bold;
+      color: #333 !important;
+      letter-spacing: 2px;
+    }
+    .nav-link {
+      color: #555 !important;
+      transition: 0.3s;
+    }
+    .nav-link.active {
+      color: #00d1ff !important;
+      font-weight: bold;
+    }
+
+    /* 區塊通用樣式 */
+    .section-padding {
+      padding-top: 100px;
+      padding-bottom: 80px;
+      min-height: 80vh;
+    }
+
+    /* 裝飾性卡片 */
+    .custom-card {
+      background: rgba(255, 255, 255, 0.8);
+      border: 1px solid #ddd;
+      border-radius: 15px;
+      padding: 30px;
+      transition: 0.4s;
+      height: 100%;
+      backdrop-filter: blur(5px);
+    }
+    .custom-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+      border-color: #00d1ff;
+    }
+
+    .hero-title {
+      font-size: 3.5rem;
+      font-weight: bold;
+      background: linear-gradient(to right, #2c3e50, #00d1ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 20px;
+    }
+
+    .portfolio-box {
+      background: #eee;
+      height: 200px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 30px;
+      border-radius: 10px;
+      border-left: 5px solid #00d1ff;
+      font-weight: bold;
+    }
+    
+    .btn-contact {
+      border: 2px solid #00d1ff;
+      color: #00d1ff;
+      padding: 10px 30px;
+      border-radius: 50px;
+      transition: 0.3s;
+    }
+    .btn-contact:hover {
+      background: #00d1ff;
+      color: white;
+    }
+  </style>
+</head>
+<body data-spy="scroll" data-target=".navbar" data-offset="100">
+
+<nav class="navbar navbar-expand-md navbar-light fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">撰曄建築數位影像</a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#collapsibleNavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="collapsibleNavbar">
+      <ul class="navbar-nav ml-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="#home">首頁</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#about">關於我們</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#services">產品服務</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbardrop" data-toggle="dropdown">
+            作品展示
+          </a>
+          <div class="dropdown-menu">
+            <a class="dropdown-item" href="#portfolio-1">商業/豪宅系列</a>
+            <a class="dropdown-item" href="#portfolio-2">景觀/美學系列</a>
+          </div>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#contact">聯絡我們</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div id="home" class="container-fluid section-padding text-center">
+  <div class="container">
+    <h1 class="hero-title">數位建築的極限可能</h1>
+    <p class="lead text-secondary">打破空間邊界，用影像賦予建築靈魂。</p>
+    <div class="mt-5" style="height: 300px; background: url('https://via.placeholder.com/1200x400/f0f0f0/888888?text=Hero+Image') center/cover; border-radius: 20px;"></div>
+  </div>
+</div>
+
+<div id="about" class="container-fluid section-padding bg-white-50">
+  <div class="container">
+    <h2 class="mb-4">關於我們</h2>
+    <div class="row">
+      <div class="col-md-6">
+        <p class="pt-3">我們不只是製作 3D 渲染，我們是空間的轉譯者。撰曄致力於透過數位技術，將設計圖紙轉化為觸動人心的感官體驗。</p>
+        <p>憑藉多年的業界經驗，我們精準捕捉建築師的意圖，並轉化為市場溝通的強力語言。</p>
+      </div>
+      <div class="col-md-6">
+        <div class="p-5 text-center" style="background: #e9ecef; border-radius: 20px;">
+          <h4>3D 技術 × 藝術美學</h4>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="services" class="container-fluid section-padding">
+  <div class="container">
+    <h2 class="mb-5">產品服務</h2>
+    <div class="row">
+      <div class="col-md-4 mb-4">
+        <div class="custom-card">
+          <h3>高擬真透視圖</h3>
+          <p>極致細節的光影表現，讓未完工的建築如臨現場。</p>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="custom-card">
+          <h3>720° 全景導覽</h3>
+          <p>沉浸式互動體驗，讓客戶自由穿梭於未來空間。</p>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="custom-card">
+          <h3>建築動畫</h3>
+          <p>流暢的動態敘事，捕捉建築與光影流動的瞬間。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="portfolio-1" class="container-fluid section-padding bg-light">
+  <div class="container">
+    <h2 class="mb-4">作品展示 - 空間系列</h2>
+    <div class="row">
+      <div class="col-sm-6">
+         <img src="./images/07.webp"width=850>
+      </div>
+         <img src="./images/06.webp"width=850>
+    </div>
+  </div>
+</div>
+
+<div id="portfolio-2" class="container-fluid section-padding">
+  <div class="container">
+    <h2 class="mb-4">作品展示 - 美學系列</h2>
+   <div class="row">
+      <div class="col-sm-6">
+         <img src="./images/01.webp"width=850>
+      </div>
+         <img src="./images/04.webp"width=850>
+    </div>
+  </div>
+</div>
+
+<div id="contact" class="container-fluid section-padding text-center bg-dark text-white">
+  <div class="container">
+    <h2 class="mb-4 text-white">啟動你的專案</h2>
+    <p class="mb-5">準備好讓你的設計發光了嗎？請與我們聯絡。</p>
+    <a href="mailto:contact@example.com" class="btn btn-contact">立即發送郵件</a>
+    <div class="mt-5 text-muted">
+      <small>© 2025 撰曄建築數位影像 版權所有</small>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
